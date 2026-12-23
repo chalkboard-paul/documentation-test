@@ -1,3 +1,0 @@
-# 02 projects
-
-Placeholder.
