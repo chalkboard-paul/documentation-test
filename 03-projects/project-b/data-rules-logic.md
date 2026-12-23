@@ -1,6 +1,6 @@
 [Home](README.md)
 
-# Project B | Data Rules / Logic
+## Project B | Data Rules / Logic
 
 ### Logic to be aware of
 
