@@ -1,4 +1,4 @@
-[Home](../README.md) › **Getting started**
+[Home](../README.md)
 
 # Getting started
 
