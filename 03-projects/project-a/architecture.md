@@ -1,4 +1,4 @@
-[Home](../../README.md) › [Projects](../README.md) › [Project A](./README.md) › **Architecture**
+[Home](../../README.md)
 
 # Architecture
 

@@ -1,3 +1,0 @@
-# incident handling
-
-Placeholder.
