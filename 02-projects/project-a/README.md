@@ -1,19 +1,18 @@
-[Home](../../README.md) › [Projects](../README.md) › [Project A](./README.md) › **Architecture**
+[Home](../../README.md) › [Projects](../README.md) › **Project A**
 
-# Architecture
+# Project A
 
-## Overview
-Short description.
+**Status:** Active | **Owner:** A. Smith | **Last reviewed:** 2026-12
 
-```mermaid
-flowchart LR
-    A[Source system] --> B[Pipeline] --> C[Dashboard]
-```
+## Purpose
+One or two sentences on what this project does and why it exists.
 
-## Components
-| Component | Purpose | Owner |
-|---|---|---|
-| Pipeline | Loads and cleans data | A. Smith |
+## Pages
+- [Architecture](./architecture.md)
+- [Data sources](./data-sources.md)
+- [Runbook](./runbook.md)
+- [Change log](./change-log.md)
 
----
-Previous: [Data sources](./data-sources.md) | Next: [Runbook](./runbook.md)
+## Key links
+- Repo: ...
+- Dashboard: ...
