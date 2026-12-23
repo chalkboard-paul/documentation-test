@@ -1,4 +1,4 @@
-[Home](../README.md)
+[Home](../../README.md)
 
 # Updating Tableau from Databricks
 
