@@ -77,11 +77,8 @@ A hypothetical example. Replace the tables and join keys with the real ones.
 
 ```mermaid
 flowchart LR
-    subgraph DS["Tableau data source: name"]
         F[(table_name)] -->|"Left join on key_1"| D1[(dimension_table_1)]
         F -->|"Inner join on key_2"| D2[(dimension_table_2)]
-    end
-    DS --> W[Dashboard name]
 ```
 
 ## Key links
