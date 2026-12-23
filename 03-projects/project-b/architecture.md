@@ -1,4 +1,6 @@
-## Architecture
+[Home](../../README.md)
+
+## Project B | Architecture
 
 ```mermaid
 flowchart LR
