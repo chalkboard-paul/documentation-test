@@ -1,4 +1,4 @@
-# Team Docs
+# Team BI Docs
 
 Documentation for all our projects, processes and runbooks.
 New here? Start with [Getting started](./01-getting-started/README.md).
