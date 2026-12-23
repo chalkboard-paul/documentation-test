@@ -16,8 +16,5 @@ New here? Start with [Getting started](./01-getting-started/README.md).
 - [Updating Tableau from Databricks](./02-general/Databricks/updating-tableau-from-databricks.md)
 
 ### Projects
-- [Projects overview](./03-projects/README.md)
 - [Project A](./03-projects/project-a/README.md)
-  - [Architecture](./03-projects/project-a/architecture.md)
-  - [Data sources](./03-projects/project-a/data-sources.md)
 - [Project B](./03-projects/project-b/README.md)
