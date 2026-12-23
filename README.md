@@ -16,5 +16,5 @@ New here? Start with [Getting started](./01-getting-started/README.md).
 - [Updating Tableau from Databricks](./02-general/Databricks/updating-tableau-from-databricks.md)
 
 ### Projects
-- [Project A](./03-projects/project-a/README.md)
-- [Project B](./03-projects/project-b/README.md)
+- [Project A](./03-projects/project-a/README.md): Single page example
+- [Project B](./03-projects/project-b/README.md): Split into separate pages
