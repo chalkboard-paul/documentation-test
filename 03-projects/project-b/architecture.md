@@ -19,6 +19,11 @@ flowchart LR
 |:---------------|:---------|:------|
 | Job name | For example, daily at 06:00 | Or "Run manually" if there is no job |
 
+### Secrets used
+
+- **`secret_name`:** What it is used for
+- **`another_secret_name`:** What it is used for
+
 ### Pipeline inputs
 
 - **`table_name1`:** Optional description
