@@ -63,5 +63,5 @@ The Tableau access token is saved as a Databricks client secret on the author's 
 
 These pages are on Confluence and need an account with access to the WDBI space.
 
-- [WDBI "How to" page for updating Tableau from Databricks](https://jllbusinessintelligence.atlassian.net/wiki/x/AQDAK)
-- [Instructions for creating a new Tableau access token and Databricks secret](https://jllbusinessintelligence.atlassian.net/wiki/x/PoBcDQ)
+- [WDBI "How to" page for updating Tableau from Databricks](https://pointerpointer.com)
+- [Instructions for creating a new Tableau access token and Databricks secret](https://share.google/HX1Cd3iHExMZCvRzP)
