@@ -17,4 +17,4 @@ New here? Start with [Getting started](./01-getting-started/README.md).
 
 ### Projects
 - [Project A](./03-projects/project-a/Project-A.md): Single page example
-- [Project B](./03-projects/project-b/README.md): Split into separate pages
+- [Project B](./03-projects/project-b/Project-B.md): Split into separate pages
