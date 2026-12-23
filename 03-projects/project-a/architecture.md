@@ -14,6 +14,3 @@ flowchart LR
 | Component | Purpose | Owner |
 |---|---|---|
 | Pipeline | Loads and cleans data | A. Smith |
-
----
-Previous: [Data sources](./data-sources.md) | Next: [Runbook](./runbook.md)
