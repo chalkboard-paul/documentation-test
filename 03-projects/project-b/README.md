@@ -1,4 +1,4 @@
-[Home](../../README.md)
+[Home](/README.md)
 
 Or do we split out the sections into separate pages. This page gives the background, and separate pages for ?Architecture; ?Data rules / logic?:
 
