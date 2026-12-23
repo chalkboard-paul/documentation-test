@@ -6,21 +6,18 @@ New here? Start with [Getting started](./01-getting-started/README.md).
 ## Menu
 
 ### Getting started
-- [Access and setup](./01-getting-started/access-and-setup.md)
-- [How to add or edit a page](./01-getting-started/contributing.md)
+- [Getting started overview](./01-getting-started/README.md)
+- [Markdown guide](./01-getting-started/markdown-guide.md)
+- [Using Claude skills](./01-getting-started/using-claude-skills.md)
+
+### General
+- [Azara](./02-general/Azara/README.md)
+- [Tableau](./02-general/Tableau/README.md)
+- [Updating Tableau from Databricks](./02-general/Databricks/updating-tableau-from-databricks.md)
 
 ### Projects
-| Project | Status | Owner | Overview |
-|---|---|---|---|
-| Project A | Active | A. Smith | [Overview](./02-projects/project-a/README.md) |
-| Project B | Planned | B. Jones | [Overview](./02-projects/project-b/README.md) |
-
-### Processes
-- [Change requests](./03-processes/change-requests.md)
-- [Incident handling](./03-processes/incident-handling.md)
-
-### Runbooks
-- [Restarting the data pipeline](./04-runbooks/restart-pipeline.md)
-
-### Templates
-- [Project page template](./templates/project-page.md)
+- [Projects overview](./03-projects/README.md)
+- [Project A](./03-projects/project-a/README.md)
+  - [Architecture](./03-projects/project-a/architecture.md)
+  - [Data sources](./03-projects/project-a/data-sources.md)
+- [Project B](./03-projects/project-b/README.md)
