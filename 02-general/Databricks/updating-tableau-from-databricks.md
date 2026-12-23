@@ -55,9 +55,6 @@ Replace the `xxx` placeholders and the upper-case text with your own values.
 | `tableau_url` | URL of the Tableau server |
 | `action` | `Refresh Workbook` or `Refresh Datasource` |
 
-> [!IMPORTANT]
-> Choose exactly one `action`, and make sure it matches the type of ID in `id_param`. A workbook ID needs `Refresh Workbook`, and a data source ID needs `Refresh Datasource`.
-
 ## Access token
 
 The Tableau access token is saved as a Databricks client secret on the author's profile. If a new token is needed, follow the Confluence instructions linked below.
