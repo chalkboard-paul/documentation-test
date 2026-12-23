@@ -1,3 +1,0 @@
-# runbook
-
-Placeholder.
