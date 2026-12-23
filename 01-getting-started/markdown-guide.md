@@ -1,4 +1,4 @@
-[Home](../README.md) › [Getting started](./README.md) › **Markdown guide**
+[Home](../README.md)
 
 # Markdown guide
 
